@@ -1,16 +1,32 @@
+# Gradle
+.gradle/
+build/
 *.iml
-.gradle
-/local.properties
-/.idea/caches
-/.idea/libraries
-/.idea/modules.xml
-/.idea/workspace.xml
-/.idea/navEditor.xml
-/.idea/assetWizardSettings.xml
-.DS_Store
-/build
-/captures
-.externalNativeBuild
-.cxx
+
+# Configuración local
 local.properties
 app/.env
+*.jks
+*.keystore
+
+# Android Studio
+.idea/
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+
+# Cloud Functions
+node_modules/
+functions/lib/
+
+# Logs de la JVM y sistema
+hs_err_pid*.log
+replay_pid*.log
+*.log
+.DS_Store
+.claude/
+.cursor/
+CLAUDE.md
+AGENTS.md
